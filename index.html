@@ -9,10 +9,10 @@
 </head>
 <body>
 <header class="nav">
-  <a class="logo" href="#top">Afnan<span>.</span></a>
+  <a class="logo" href="#top">Syed Muhammad Afnan Ali<span>.</span></a>
   <nav>
     <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
-    <a href="#engagements">Engagements</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    <a href="#engagements">Engagements</a><a href="#methodology">Methodology</a><a href="#writing">Writing</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -32,6 +32,7 @@
   <section id="about" class="section">
     <h2>About</h2>
     <p>Penetration Tester in offensive security at Risk Associates, working across web applications, REST APIs, mobile apps, internal and external networks, and cloud-hosted environments. My approach is methodical: map the attack surface, test authorisation and business logic as hard as input handling, chain low-severity issues into real impact, and report every finding with a reproducible proof of concept, CVSS 3.1 scoring and remediation guidance, followed by retesting.</p>
+    <p>My strongest area is authorisation testing in APIs and financial applications, where a single broken object-level check can expose another customer's account or transactions. I combine that with red team tradecraft from CRTO and CRTA: Active Directory enumeration, Kerberos abuse, privilege escalation, lateral movement and Cobalt Strike C2 operations, always inside authorised scope.</p>
     <p>Certified Red Team Operator (CRTO) and Certified Red Team Analyst (CRTA), with hands-on Active Directory attack and defence evasion experience in lab environments using Cobalt Strike.</p>
   </section>
 
@@ -86,13 +87,65 @@
   <section id="certifications" class="section">
     <h2>Certifications &amp; Training</h2>
     <div class="grid">
-      <div class="card cert"><h3>CRTO</h3><p>Certified Red Team Operator<br>Zero-Point Security</p>
+      <div class="card cert"><h3>CRTO</h3><p>My strongest area is authorisation testing in APIs and financial applications, where a single broken object-level check can expose another customer's account or transactions. I combine that with red team tradecraft from CRTO and CRTA: Active Directory enumeration, Kerberos abuse, privilege escalation, lateral movement and Cobalt Strike C2 operations, always inside authorised scope.</p>
+    <p>Certified Red Team Operator<br>Zero-Point Security</p>
       <a href="https://certs.zeropointsecurity.co.uk/41aa1da6-74e3-4bae-a137-8d855bb362bb" target="_blank" rel="noopener">Verify credential →</a></div>
       <div class="card cert"><h3>CRTA</h3><p>Certified Red Team Analyst<br>CyberWarFare Labs</p></div>
       <div class="card cert"><h3>PortSwigger</h3><p>Web Security Academy<br>Hands-on web application security training</p></div>
       <div class="card cert"><h3>Google</h3><p>Google Cybersecurity Professional Certificate<br>Google / Coursera</p></div>
       <div class="card cert"><h3>Cloud Security</h3><p>Introduction to Cloud Security<br>Simplilearn SkillUp</p></div>
       <div class="card cert"><h3>Education</h3><p>BS Information Technology<br>Bahria University</p></div>
+    </div>
+  </section>
+
+
+  <section id="methodology" class="section">
+    <h2>How I Test</h2>
+    <p>Every engagement follows a structured methodology aligned with OWASP WSTG and PTES, adapted to the target. Findings are only reported once reproduced, so a report never contains scanner noise dressed up as vulnerabilities.</p>
+    <div class="grid">
+      <div class="card"><h3>1. Recon &amp; Mapping</h3><p>Attack-surface discovery: subdomains, exposed services, API endpoints, technology fingerprinting and role mapping across every user type the application supports.</p></div>
+      <div class="card"><h3>2. Authentication &amp; Session</h3><p>Login, registration, password reset and MFA flows, JWT signature and algorithm verification, OAuth 2.0 flows, session fixation, token lifetime and logout invalidation.</p></div>
+      <div class="card"><h3>3. Authorisation</h3><p>The highest-value testing area in modern APIs: BOLA/IDOR, broken function-level authorisation, privilege escalation between roles, and horizontal access to other users' objects and transactions.</p></div>
+      <div class="card"><h3>4. Input &amp; Business Logic</h3><p>Injection classes, SSRF, file upload abuse, race conditions, and the logic flaws scanners miss: price manipulation, workflow bypass, limit and quota abuse.</p></div>
+      <div class="card"><h3>5. Mobile &amp; API</h3><p>Static analysis with MobSF and JADX, runtime instrumentation with Frida, certificate pinning assessment, insecure local storage, and API traffic interception and replay.</p></div>
+      <div class="card"><h3>6. Network &amp; AD</h3><p>Internal and external network testing, service enumeration, SMB and LDAP exposure, Kerberos attack paths, and Active Directory privilege-escalation routes to domain dominance in lab scope.</p></div>
+      <div class="card"><h3>7. Reporting</h3><p>Each finding ships with a step-by-step proof of concept, affected endpoint, CVSS 3.1 score with vector, business impact in plain language, and specific remediation guidance developers can act on.</p></div>
+      <div class="card"><h3>8. Retesting</h3><p>After fixes, every reported issue is retested and closed with evidence, so remediation is verified rather than assumed.</p></div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card"><h3>Web Application Pentesting</h3><p>Full-scope manual testing of web applications against OWASP methodology, with authenticated testing across all roles.</p></div>
+      <div class="card"><h3>API Security Testing</h3><p>REST API authorisation, authentication, rate limiting, data exposure and business-logic testing, including BOLA and mass assignment.</p></div>
+      <div class="card"><h3>Mobile App Pentesting</h3><p>Android and iOS testing covering storage, transport security, runtime protections and backend API abuse.</p></div>
+      <div class="card"><h3>Network Pentesting</h3><p>Internal and external network assessments, exposed service analysis and segmentation validation.</p></div>
+      <div class="card"><h3>Red Team Operations</h3><p>Adversary emulation in authorised scope: initial access, Active Directory escalation, lateral movement and C2 tradecraft with Cobalt Strike.</p></div>
+      <div class="card"><h3>Vulnerability Assessment</h3><p>Structured scanning plus manual validation, prioritised by exploitability and business impact rather than raw CVSS alone.</p></div>
+    </div>
+  </section>
+
+  <section id="writing" class="section">
+    <h2>Writing &amp; Research</h2>
+    <div class="grid">
+      <div class="card"><h3>JWT Verification Attacks</h3><p>How broken JWT signature verification, algorithm confusion and weak key handling turn tokens into account-takeover primitives.</p>
+      <a href="https://www.linkedin.com/feed/update/urn:li:activity:7540756109876350976/" target="_blank" rel="noopener">Read on LinkedIn →</a></div>
+      <div class="card"><h3>Availability Incident vs Breach</h3><p>A technical breakdown of Pakistan's digital wallet disruptions: token revocation, API and switch layers, and why ledger reconciliation separates an outage from a breach.</p>
+      <a href="https://www.linkedin.com/feed/update/urn:li:activity:7543702991183347712/" target="_blank" rel="noopener">Read on LinkedIn →</a></div>
+      <div class="card"><h3>CRTO &amp; CRTA</h3><p>My strongest area is authorisation testing in APIs and financial applications, where a single broken object-level check can expose another customer's account or transactions. I combine that with red team tradecraft from CRTO and CRTA: Active Directory enumeration, Kerberos abuse, privilege escalation, lateral movement and Cobalt Strike C2 operations, always inside authorised scope.</p>
+    <p>Certified Red Team Operator and Certified Red Team Analyst, covering Active Directory attacks, C2 operations and adversary emulation tradecraft.</p>
+      <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7542141537179160576/" target="_blank" rel="noopener">Announcement →</a></div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <h2>Working With Me</h2>
+    <div class="grid">
+      <div class="card"><h3>Authorised testing only</h3><p>All testing is performed under written authorisation with an agreed scope and rules of engagement. No exceptions.</p></div>
+      <div class="card"><h3>Confidentiality</h3><p>Client names, data and findings stay confidential. Public summaries are sanitised and shared only in generic form.</p></div>
+      <div class="card"><h3>Availability</h3><p>Based in Rawalpindi, Pakistan. Open to remote roles worldwide and on-site roles in Islamabad / Rawalpindi, plus international roles with visa sponsorship.</p></div>
+      <div class="card"><h3>Notice period</h3><p>Currently employed full-time. One month notice period.</p></div>
     </div>
   </section>
 
