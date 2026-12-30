@@ -95,3 +95,8 @@ html{scroll-behavior:smooth}
 .skill h3::after{content:" +";color:var(--red)}
 .skill:hover h3::after{content:" –"}
 @media(hover:none){.skill-more{max-height:none;opacity:1;margin-top:10px}}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:40px}
+.stats div{border:1px solid var(--line);background:rgba(29,13,16,.75);border-radius:14px;padding:18px}
+.stats strong{display:block;color:var(--gold);font-size:17px}
+.stats span{color:var(--muted);font-size:14px}
