@@ -40,96 +40,94 @@
     <p>I break into systems the way real adversaries do, then show defenders exactly how it happened. My day-to-day work is manual penetration testing of web applications, REST APIs, mobile apps and networks, with a focus on the flaws automated scanners cannot reason about: broken object-level authorisation, function-level access control gaps, JWT and OAuth verification weaknesses, race conditions and business-logic abuse in financial workflows.</p>
     <p>On the red team side, I work Active Directory attack paths end to end: enumeration, Kerberos abuse, privilege escalation, lateral movement and command-and-control operations, always inside authorised scope with agreed rules of engagement. That offensive depth is backed by the CRTO and CRTA certifications, and it changes how I test applications too, because I am always looking for the chain, not the isolated bug. A low-severity IDOR plus a weak password reset flow plus a verbose error is not three findings to me. It is one account takeover waiting to be assembled.</p>
     <p>Method matters as much as impact. I map every role an application supports, test authorisation horizontally and vertically, intercept and replay API traffic, instrument mobile apps at runtime, and validate every finding with a reproducible proof of concept before it enters a report. Each report carries CVSS 3.1 scoring, business impact in plain language, and remediation guidance specific enough for a developer to fix without a follow-up call. Fixes are retested and closed with evidence.</p>
-    <p>Recent work spans banking web and API platforms, mobile financial applications, internal networks and cloud-hosted enterprise systems. Client details stay confidential; the methodology and the thinking are what I publish.</p>
-    </section>
+    <p>Recent work spans banking web and API platforms, mobile financial applications, internal networks and cloud-hosted enterprise systems. Client details stay confidential; the methodology and the thinking are what I publish. Outside client work, I write technical breakdowns of real incidents and attack techniques, because explaining a vulnerability clearly is part of fixing it.</p>
+  </section>
 
   <section id="skills" class="section">
     <h2>Technical Skills</h2>
-    <div class="grid">
-      <div class="card"><h3>Offensive Security</h3><p>Penetration Testing, Red Teaming, Adversary Emulation, Vulnerability Assessment, Active Directory Security</p></div>
-      <div class="card"><h3>Application Security</h3><p>Web, REST API and Mobile Security, OWASP Top 10, BOLA / BFLA / IDOR, JWT and OAuth 2.0 attacks, business logic flaws</p></div>
-      <div class="card"><h3>Tools</h3><p>Burp Suite Professional, Cobalt Strike, Nmap, Nessus, Nuclei, SQLmap, Metasploit, ffuf, Gobuster, MobSF, JADX, Frida, Wireshark</p></div>
-      <div class="card"><h3>Reporting &amp; Cloud</h3><p>CVSS 3.1 scoring, proof-of-concept reporting, remediation guidance, retesting, AWS / Azure / GCP security basics</p></div>
-      <div class="card"><h3>Scripting</h3><p>Python, Bash, JavaScript, Java, SQL</p></div>
-      <div class="card"><h3>Network Security</h3><p>Internal and external network testing, service enumeration, privilege escalation paths, lateral movement analysis</p></div>
+    <p class="note">Hover or tap a card to expand.</p>
+    <div class="grid skills-grid">
+      <div class="card skill"><h3>Red Teaming &amp; Adversary Emulation</h3><div class="skill-more"><p>Active Directory enumeration and attack paths, Kerberos abuse including Kerberoasting and AS-REP roasting, ACL abuse, delegation attacks, privilege escalation, lateral movement, persistence and defence evasion, Cobalt Strike C2 operations, and adversary TTP emulation mapped to MITRE ATT&amp;CK.</p></div></div>
+      <div class="card skill"><h3>Web Application Security</h3><div class="skill-more"><p>OWASP WSTG methodology, authentication and session management, access control, injection classes, SSRF, XXE, file upload abuse, race conditions, cache poisoning, and business-logic flaws in multi-step workflows.</p></div></div>
+      <div class="card skill"><h3>API Security</h3><div class="skill-more"><p>REST API testing with a focus on BOLA/IDOR, broken function-level authorisation, mass assignment, excessive data exposure, rate-limit and resource-consumption abuse, JWT signature and algorithm verification attacks, and OAuth 2.0 flow weaknesses.</p></div></div>
+      <div class="card skill"><h3>Mobile Security</h3><div class="skill-more"><p>Android and iOS testing: static analysis with MobSF and JADX, runtime instrumentation with Frida, certificate pinning assessment, insecure local storage, deep-link abuse, and backend API traffic interception and replay.</p></div></div>
+      <div class="card skill"><h3>Network Security</h3><div class="skill-more"><p>Internal and external network penetration testing, service enumeration and exploitation validation, SMB and LDAP exposure, segmentation testing, and privilege-escalation paths from a foothold to domain-level access.</p></div></div>
+      <div class="card skill"><h3>Cloud Security</h3><div class="skill-more"><p>Security assessment of cloud-hosted applications and infrastructure across AWS, Azure and GCP: exposed storage, metadata-service SSRF paths, identity and permission misconfigurations, and public attack-surface review.</p></div></div>
+      <div class="card skill"><h3>Tools</h3><div class="skill-more"><p>Burp Suite Professional, Cobalt Strike, Nmap, Nessus, Nuclei, SQLmap, Metasploit, ffuf, Gobuster, MobSF, JADX, Frida, Wireshark, BloodHound-style AD path analysis, and custom Python and Bash tooling for repetitive testing tasks.</p></div></div>
+      <div class="card skill"><h3>Reporting &amp; Remediation</h3><div class="skill-more"><p>Reproducible proof-of-concept write-ups, CVSS 3.1 scoring with vectors, business-impact framing for non-technical stakeholders, developer-ready remediation guidance, executive summaries, and evidence-based retesting to closure.</p></div></div>
+      <div class="card skill"><h3>Scripting &amp; Automation</h3><div class="skill-more"><p>Python for exploit proof-of-concepts and test automation, Bash for enumeration workflows, JavaScript and Java for understanding application code during white-box review, and SQL for injection validation.</p></div></div>
     </div>
   </section>
 
   <section id="experience" class="section">
     <h2>Experience</h2>
     <div class="job">
-      <div class="job-head"><h3>Penetration Tester, Offensive Security</h3><span>Nov 2025 – Present</span></div>
+      <div class="job-head"><h3>Penetration Tester, Offensive Security (MSSP)</h3><span>Nov 2025 – Present</span></div>
       <p class="org">Risk Associates Pvt. Ltd. · Islamabad</p>
       <ul>
-        <li>Web, API, mobile, network and cloud-hosted security assessments for enterprise and financial-sector clients.</li>
-        <li>Authorisation testing including BOLA, BFLA and IDOR, plus JWT and OAuth 2.0 verification attacks.</li>
-        <li>Findings reported with proof of concept, CVSS 3.1 severity, remediation guidance and retest verification.</li>
+        <li>Manual penetration testing of web applications, REST APIs, mobile applications, internal and external networks, and cloud-hosted environments for enterprise and financial-sector clients.</li>
+        <li>Authorisation-focused testing: BOLA, BFLA and IDOR across multi-role applications, horizontal and vertical privilege-escalation paths, and transaction-level access control in financial workflows.</li>
+        <li>Authentication attacks including JWT verification bypass classes, OAuth 2.0 flow weaknesses, session-management flaws and password-reset abuse.</li>
+        <li>Mobile assessments covering static and dynamic analysis, runtime instrumentation, insecure storage and backend API abuse.</li>
+        <li>Every finding delivered with a reproducible proof of concept, CVSS 3.1 severity, business impact, remediation guidance and retest verification.</li>
       </ul>
     </div>
     <div class="job">
       <div class="job-head"><h3>Jr. Penetration Tester (Intern)</h3><span>Jul 2025 – Oct 2025</span></div>
       <p class="org">Risk Associates Pvt. Ltd. · Islamabad</p>
-      <ul><li>Supported vulnerability assessments and penetration tests across web and network environments.</li></ul>
+      <ul>
+        <li>Supported vulnerability assessments and penetration tests across web and network environments.</li>
+        <li>Enumeration, scanning and manual validation of findings under senior tester review.</li>
+        <li>Converted to a full-time Penetration Tester role on performance.</li>
+      </ul>
     </div>
     <div class="job">
       <div class="job-head"><h3>Security Analyst Intern</h3><span>Feb 2024 – May 2024</span></div>
       <p class="org">Turi Construction Company</p>
-      <ul><li>Security monitoring and analysis support in an enterprise IT environment.</li></ul>
+      <ul>
+        <li>Security monitoring and analysis support in an enterprise IT environment.</li>
+        <li>Exposure to defensive operations that now informs how I design and report offensive engagements.</li>
+      </ul>
     </div>
   </section>
 
   <section id="engagements" class="section">
     <h2>Security Engagements</h2>
-    <p class="note">Sanitised summaries. Client names withheld under NDA.</p>
+    <p class="note">Sanitised summaries from authorised assessments. Client names withheld under NDA.</p>
     <div class="grid">
-      <div class="card"><h3>Banking Web &amp; API Security</h3><p>Authorisation and session-management testing of financial web applications and REST APIs, including object-level access control flaws.</p></div>
-      <div class="card"><h3>Mobile Financial Applications</h3><p>Android and iOS application testing: insecure storage, API traffic analysis, runtime instrumentation with Frida and MobSF.</p></div>
-      <div class="card"><h3>Internal Network Testing</h3><p>Internal network assessment covering service exposure, privilege escalation paths and Active Directory misconfigurations.</p></div>
-      <div class="card"><h3>External Infrastructure</h3><p>External attack-surface assessment of internet-facing systems, forgotten services and exposed management interfaces.</p></div>
-      <div class="card"><h3>Cloud &amp; Enterprise Web</h3><p>Security testing of cloud-hosted and enterprise web infrastructure against OWASP methodology.</p></div>
-      <div class="card"><h3>Red Team Labs</h3><p>Active Directory adversary emulation in lab environments: initial access, privilege escalation, lateral movement and C2 operations with Cobalt Strike.</p></div>
+      <div class="card"><h3>Banking Web &amp; API Security</h3><p>Authorisation and session-management testing of financial web applications and REST APIs. Object-level access control, transaction workflows and role separation tested across customer, agent and administrative roles, with chained findings demonstrated end to end.</p></div>
+      <div class="card"><h3>Mobile Financial Applications</h3><p>Android and iOS wallet and banking apps: static analysis, runtime instrumentation, certificate pinning, insecure storage, and interception of backend API traffic to test server-side authorisation independently of the client.</p></div>
+      <div class="card"><h3>Internal Network &amp; Active Directory</h3><p>Internal network assessment from a standard user foothold: service exposure, SMB and LDAP weaknesses, Kerberos attack paths, ACL abuse and privilege-escalation routes toward domain dominance.</p></div>
+      <div class="card"><h3>External Infrastructure</h3><p>Internet-facing attack surface: forgotten subdomains, exposed management interfaces, outdated services and misconfigured remote access, validated manually so only genuinely exploitable exposure is reported.</p></div>
+      <div class="card"><h3>Cloud &amp; Enterprise Web</h3><p>Cloud-hosted and enterprise web infrastructure tested against OWASP methodology, including identity misconfigurations, exposed storage and SSRF paths toward cloud metadata services.</p></div>
+      <div class="card"><h3>Red Team Lab Operations</h3><p>Full adversary-emulation exercises in lab environments: initial access, Cobalt Strike beaconing, privilege escalation, lateral movement, persistence and objective completion under detection pressure.</p></div>
     </div>
   </section>
-
-  <section id="certifications" class="section">
-    <h2>Certifications &amp; Training</h2>
-    <div class="grid">
-      <div class="card cert"><h3>CRTO</h3><p>My strongest area is authorisation testing in APIs and financial applications, where a single broken object-level check can expose another customer's account or transactions. I combine that with red team tradecraft from CRTO and CRTA: Active Directory enumeration, Kerberos abuse, privilege escalation, lateral movement and Cobalt Strike C2 operations, always inside authorised scope.</p>
-    <p>Certified Red Team Operator<br>Zero-Point Security</p>
-      <a href="https://certs.zeropointsecurity.co.uk/41aa1da6-74e3-4bae-a137-8d855bb362bb" target="_blank" rel="noopener">Verify credential →</a></div>
-      <div class="card cert"><h3>CRTA</h3><p>Certified Red Team Analyst<br>CyberWarFare Labs</p></div>
-      <div class="card cert"><h3>PortSwigger</h3><p>Web Security Academy<br>Hands-on web application security training</p></div>
-      <div class="card cert"><h3>Google</h3><p>Google Cybersecurity Professional Certificate<br>Google / Coursera</p></div>
-      <div class="card cert"><h3>Cloud Security</h3><p>Introduction to Cloud Security<br>Simplilearn SkillUp</p></div>
-      <div class="card cert"><h3>Education</h3><p>BS Information Technology<br>Bahria University</p></div>
-    </div>
-  </section>
-
 
   <section id="methodology" class="section">
     <h2>How I Test</h2>
-    <p>Every engagement follows a structured methodology aligned with OWASP WSTG and PTES, adapted to the target. Findings are only reported once reproduced, so a report never contains scanner noise dressed up as vulnerabilities.</p>
+    <p>Structured methodology aligned with OWASP WSTG and PTES, adapted to the target. Nothing enters a report until it is reproduced, so findings are evidence, not scanner output.</p>
     <div class="grid">
-      <div class="card"><h3>1. Recon &amp; Mapping</h3><p>Attack-surface discovery: subdomains, exposed services, API endpoints, technology fingerprinting and role mapping across every user type the application supports.</p></div>
-      <div class="card"><h3>2. Authentication &amp; Session</h3><p>Login, registration, password reset and MFA flows, JWT signature and algorithm verification, OAuth 2.0 flows, session fixation, token lifetime and logout invalidation.</p></div>
-      <div class="card"><h3>3. Authorisation</h3><p>The highest-value testing area in modern APIs: BOLA/IDOR, broken function-level authorisation, privilege escalation between roles, and horizontal access to other users' objects and transactions.</p></div>
-      <div class="card"><h3>4. Input &amp; Business Logic</h3><p>Injection classes, SSRF, file upload abuse, race conditions, and the logic flaws scanners miss: price manipulation, workflow bypass, limit and quota abuse.</p></div>
-      <div class="card"><h3>5. Mobile &amp; API</h3><p>Static analysis with MobSF and JADX, runtime instrumentation with Frida, certificate pinning assessment, insecure local storage, and API traffic interception and replay.</p></div>
-      <div class="card"><h3>6. Network &amp; AD</h3><p>Internal and external network testing, service enumeration, SMB and LDAP exposure, Kerberos attack paths, and Active Directory privilege-escalation routes to domain dominance in lab scope.</p></div>
-      <div class="card"><h3>7. Reporting</h3><p>Each finding ships with a step-by-step proof of concept, affected endpoint, CVSS 3.1 score with vector, business impact in plain language, and specific remediation guidance developers can act on.</p></div>
-      <div class="card"><h3>8. Retesting</h3><p>After fixes, every reported issue is retested and closed with evidence, so remediation is verified rather than assumed.</p></div>
+      <div class="card"><h3>1. Scope &amp; Rules of Engagement</h3><p>Written authorisation, agreed scope, testing windows, escalation contacts and out-of-bounds systems confirmed before a single packet is sent.</p></div>
+      <div class="card"><h3>2. Recon &amp; Attack-Surface Mapping</h3><p>Subdomains, exposed services, API endpoints, technology fingerprinting and a complete map of every role and trust boundary the application supports.</p></div>
+      <div class="card"><h3>3. Authentication &amp; Session</h3><p>Registration, login, MFA, password reset and account recovery flows, JWT and OAuth verification, session fixation, token lifetime and logout invalidation.</p></div>
+      <div class="card"><h3>4. Authorisation</h3><p>BOLA/IDOR, function-level access control, horizontal and vertical privilege escalation, and transaction-level checks tested with real multi-role accounts.</p></div>
+      <div class="card"><h3>5. Input, Logic &amp; Chaining</h3><p>Injection, SSRF, upload abuse and race conditions, plus the logic flaws scanners miss, chained together until business impact is proven.</p></div>
+      <div class="card"><h3>6. Mobile, Network &amp; AD</h3><p>Runtime instrumentation of mobile apps, internal network exploitation paths, and Active Directory escalation routes where scope allows.</p></div>
+      <div class="card"><h3>7. Reporting</h3><p>Step-by-step proof of concept, CVSS 3.1 vector, plain-language business impact and developer-ready remediation for every finding, plus an executive summary.</p></div>
+      <div class="card"><h3>8. Retest &amp; Closure</h3><p>Fixes are retested against the original proof of concept and closed with evidence. Unfixed items stay open and visible.</p></div>
     </div>
   </section>
 
   <section id="services" class="section">
     <h2>Services</h2>
     <div class="grid">
-      <div class="card"><h3>Web Application Pentesting</h3><p>Full-scope manual testing of web applications against OWASP methodology, with authenticated testing across all roles.</p></div>
-      <div class="card"><h3>API Security Testing</h3><p>REST API authorisation, authentication, rate limiting, data exposure and business-logic testing, including BOLA and mass assignment.</p></div>
-      <div class="card"><h3>Mobile App Pentesting</h3><p>Android and iOS testing covering storage, transport security, runtime protections and backend API abuse.</p></div>
-      <div class="card"><h3>Network Pentesting</h3><p>Internal and external network assessments, exposed service analysis and segmentation validation.</p></div>
-      <div class="card"><h3>Red Team Operations</h3><p>Adversary emulation in authorised scope: initial access, Active Directory escalation, lateral movement and C2 tradecraft with Cobalt Strike.</p></div>
-      <div class="card"><h3>Vulnerability Assessment</h3><p>Structured scanning plus manual validation, prioritised by exploitability and business impact rather than raw CVSS alone.</p></div>
+      <div class="card"><h3>Web Application Penetration Testing</h3><p>Full-scope manual testing with authenticated access across all roles. Authorisation, authentication, session, input handling and business logic, reported with proof of concept and remediation.</p></div>
+      <div class="card"><h3>API Security Testing</h3><p>REST API authorisation and authentication deep-dive: BOLA, mass assignment, data exposure, rate limiting, JWT and OAuth weaknesses, and abuse of business workflows at API level.</p></div>
+      <div class="card"><h3>Mobile Application Testing</h3><p>Android and iOS assessments covering storage, transport security, runtime protections, reverse engineering resistance and backend API authorisation.</p></div>
+      <div class="card"><h3>Network Penetration Testing</h3><p>Internal and external network testing: exposed services, segmentation validation, and realistic escalation paths from foothold to critical assets.</p></div>
+      <div class="card"><h3>Red Team Operations</h3><p>Objective-based adversary emulation under agreed rules of engagement, measuring detection and response as much as technical compromise.</p></div>
+      <div class="card"><h3>Vulnerability Assessment</h3><p>Structured scanning with manual validation, prioritised by exploitability and business impact, with a remediation roadmap instead of a raw findings dump.</p></div>
     </div>
   </section>
 
@@ -140,25 +138,47 @@
       <a href="https://www.linkedin.com/feed/update/urn:li:activity:7540756109876350976/" target="_blank" rel="noopener">Read on LinkedIn →</a></div>
       <div class="card"><h3>Availability Incident vs Breach</h3><p>A technical breakdown of Pakistan's digital wallet disruptions: token revocation, API and switch layers, and why ledger reconciliation separates an outage from a breach.</p>
       <a href="https://www.linkedin.com/feed/update/urn:li:activity:7543702991183347712/" target="_blank" rel="noopener">Read on LinkedIn →</a></div>
-      <div class="card"><h3>CRTO &amp; CRTA</h3><p>My strongest area is authorisation testing in APIs and financial applications, where a single broken object-level check can expose another customer's account or transactions. I combine that with red team tradecraft from CRTO and CRTA: Active Directory enumeration, Kerberos abuse, privilege escalation, lateral movement and Cobalt Strike C2 operations, always inside authorised scope.</p>
-    <p>Certified Red Team Operator and Certified Red Team Analyst, covering Active Directory attacks, C2 operations and adversary emulation tradecraft.</p>
+      <div class="card"><h3>Red Team Certifications</h3><p>Operator and analyst level red team certifications covering Active Directory attacks, C2 operations and adversary emulation tradecraft.</p>
       <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7542141537179160576/" target="_blank" rel="noopener">Announcement →</a></div>
+    </div>
+  </section>
+
+  <section id="certifications" class="section">
+    <h2>Certifications &amp; Training</h2>
+    <div class="grid">
+      <div class="card cert"><h3>CRTO</h3><p>Certified Red Team Operator<br>Zero-Point Security</p>
+      <a href="https://certs.zeropointsecurity.co.uk/41aa1da6-74e3-4bae-a137-8d855bb362bb" target="_blank" rel="noopener">Verify credential →</a></div>
+      <div class="card cert"><h3>CRTA</h3><p>Certified Red Team Analyst<br>CyberWarFare Labs</p></div>
+      <div class="card cert"><h3>PortSwigger</h3><p>Web Security Academy<br>Hands-on web application security training</p></div>
+      <div class="card cert"><h3>Google</h3><p>Google Cybersecurity Professional Certificate<br>Google / Coursera</p></div>
+      <div class="card cert"><h3>Cloud Security</h3><p>Introduction to Cloud Security<br>Simplilearn SkillUp</p></div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <div class="job">
+      <div class="job-head"><h3>BS Information Technology</h3><span>2020 – 2024</span></div>
+      <p class="org">Bahria University</p>
+      <p>Four-year degree in information technology covering networks, operating systems, databases, software engineering and information security fundamentals, the base layer under everything I test today.</p>
     </div>
   </section>
 
   <section id="faq" class="section">
     <h2>Working With Me</h2>
     <div class="grid">
-      <div class="card"><h3>Authorised testing only</h3><p>All testing is performed under written authorisation with an agreed scope and rules of engagement. No exceptions.</p></div>
-      <div class="card"><h3>Confidentiality</h3><p>Client names, data and findings stay confidential. Public summaries are sanitised and shared only in generic form.</p></div>
-      <div class="card"><h3>Availability</h3><p>Based in Rawalpindi, Pakistan. Open to remote roles worldwide and on-site roles in Islamabad / Rawalpindi, plus international roles with visa sponsorship.</p></div>
-      <div class="card"><h3>Notice period</h3><p>Currently employed full-time. One month notice period.</p></div>
+      <div class="card"><h3>Authorised testing only</h3><p>Every engagement runs under written authorisation with an agreed scope and rules of engagement. That protects your systems, your data and the credibility of the results.</p></div>
+      <div class="card"><h3>Evidence over noise</h3><p>No scanner dumps. Every reported finding is manually validated and reproduced, so your team fixes real risk instead of chasing false positives.</p></div>
+      <div class="card"><h3>Confidentiality</h3><p>Client names, data and findings stay confidential. Anything public is sanitised and generic, and only ever shared in a form that cannot identify a client.</p></div>
+      <div class="card"><h3>Clear communication</h3><p>Findings explained in plain language for leadership and in technical depth for developers, with remediation guidance your team can act on without a follow-up call.</p></div>
+      <div class="card"><h3>Retesting included</h3><p>After remediation, findings are retested against the original proof of concept and closed with evidence, so you know the fix actually worked.</p></div>
+      <div class="card"><h3>Availability</h3><p>Based in Rawalpindi, Pakistan. Open to remote offensive-security roles worldwide, on-site roles in Islamabad and Rawalpindi, and international roles with visa sponsorship.</p></div>
     </div>
   </section>
 
   <section id="contact" class="section contact">
     <h2>Contact</h2>
-    <p>Open to offensive-security roles, remote or Islamabad / Rawalpindi, and international roles open to Pakistan-based candidates.</p>
+    <p>Have a system you want tested before someone less friendly does? Or a role where offensive security actually matters? My inbox is open.</p>
     <div class="cta">
       <a class="btn primary" href="mailto:khanafnan260@gmail.com">khanafnan260@gmail.com</a>
       <a class="btn" href="https://www.linkedin.com/in/syedmuhammadafnanali/" target="_blank" rel="noopener">LinkedIn profile</a>

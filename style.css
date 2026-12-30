@@ -89,3 +89,9 @@ h2::after{transition:width .6s cubic-bezier(.2,.8,.2,1)}
 .section:hover h2::after{width:120px}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){.aurora{animation:none}#glow{display:none}}
+.skill{cursor:pointer}
+.skill-more{max-height:0;overflow:hidden;opacity:0;transition:max-height .55s cubic-bezier(.2,.8,.2,1),opacity .45s,margin .45s}
+.skill:hover .skill-more,.skill:focus-within .skill-more{max-height:340px;opacity:1;margin-top:10px}
+.skill h3::after{content:" +";color:var(--red)}
+.skill:hover h3::after{content:" –"}
+@media(hover:none){.skill-more{max-height:none;opacity:1;margin-top:10px}}
