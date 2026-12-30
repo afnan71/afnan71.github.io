@@ -24,7 +24,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Terminal typing
 (function(){
   const el=document.getElementById('typed'); if(!el) return;
-  const lines=['whoami','penetration_tester --crto --crta','nmap -sV target.local','burp_suite --proxy intercept','cobalt_strike beacon check-in','access granted. report written.'];
+  const lines=['whoami','penetration_tester --red-team','nmap -sV target.local','burp_suite --proxy intercept','cobalt_strike beacon check-in','access granted. report written.'];
   let li=0,ci=0,del=false;
   function tick(){
     const line=lines[li];

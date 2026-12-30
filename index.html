@@ -18,24 +18,30 @@
 
 <main id="top">
   <section class="hero">
-    <p class="kicker">Penetration Tester · Red Team &amp; Adversary Emulation</p>
-    <h1 class="glitch">Syed Muhammad<br>Afnan Ali</h1>
-    <p class="sub">CRTO · CRTA &nbsp;|&nbsp; Web, Mobile &amp; API Security &nbsp;|&nbsp; Burp Suite · OWASP</p>
-    <p class="lead">I find the weaknesses attackers would, then prove them with clear evidence and practical remediation. Offensive security across web, mobile, API, network and Active Directory environments.</p>
-    <div class="cta">
-      <a class="btn primary" href="#contact">Get in touch</a>
-      <a class="btn" href="https://www.linkedin.com/in/syedmuhammadafnanali/" target="_blank" rel="noopener">LinkedIn</a>
+    <div class="hero-top">
+      <div class="hero-text">
+        <p class="kicker">Penetration Tester · Red Team &amp; Adversary Emulation</p>
+        <h1 class="glitch">Syed Muhammad<br>Afnan Ali</h1>
+        <p class="sub">CRTO · CRTA &nbsp;|&nbsp; Web, Mobile &amp; API Security &nbsp;|&nbsp; Burp Suite · OWASP</p>
+        <p class="lead">I find the weaknesses attackers would, then prove them with clear evidence and practical remediation. Offensive security across web, mobile, API, network and Active Directory environments.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn" href="https://www.linkedin.com/in/syedmuhammadafnanali/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-photo"><img src="profile.jpg" alt="Syed Muhammad Afnan Ali, Penetration Tester"></div>
     </div>
     <div class="terminal"><span class="prompt">afnan@redteam:~$</span> <span id="typed"></span><span class="cursor"></span></div>
-    <div class="badges"><span>CRTO</span><span>CRTA</span><span>Rawalpindi, Pakistan</span><span>Open to remote</span></div>
+    <div class="badges"><span>Rawalpindi, Pakistan</span><span>Open to remote</span></div>
   </section>
 
-  <section id="about" class="section"><div class="about-grid"><div class="about-photo"><img src="profile.jpg" alt="Syed Muhammad Afnan Ali, Penetration Tester"></div><div>
+  <section id="about" class="section">
     <h2>About</h2>
-    <p>Penetration Tester in offensive security at Risk Associates, working across web applications, REST APIs, mobile apps, internal and external networks, and cloud-hosted environments. My approach is methodical: map the attack surface, test authorisation and business logic as hard as input handling, chain low-severity issues into real impact, and report every finding with a reproducible proof of concept, CVSS 3.1 scoring and remediation guidance, followed by retesting.</p>
-    <p>My strongest area is authorisation testing in APIs and financial applications, where a single broken object-level check can expose another customer's account or transactions. I combine that with red team tradecraft from CRTO and CRTA: Active Directory enumeration, Kerberos abuse, privilege escalation, lateral movement and Cobalt Strike C2 operations, always inside authorised scope.</p>
-    <p>Certified Red Team Operator (CRTO) and Certified Red Team Analyst (CRTA), with hands-on Active Directory attack and defence evasion experience in lab environments using Cobalt Strike.</p>
-  </div></div></section>
+    <p>I break into systems the way real adversaries do, then show defenders exactly how it happened. My day-to-day work is manual penetration testing of web applications, REST APIs, mobile apps and networks, with a focus on the flaws automated scanners cannot reason about: broken object-level authorisation, function-level access control gaps, JWT and OAuth verification weaknesses, race conditions and business-logic abuse in financial workflows.</p>
+    <p>On the red team side, I work Active Directory attack paths end to end: enumeration, Kerberos abuse, privilege escalation, lateral movement and command-and-control operations, always inside authorised scope with agreed rules of engagement. That offensive depth is backed by the CRTO and CRTA certifications, and it changes how I test applications too, because I am always looking for the chain, not the isolated bug. A low-severity IDOR plus a weak password reset flow plus a verbose error is not three findings to me. It is one account takeover waiting to be assembled.</p>
+    <p>Method matters as much as impact. I map every role an application supports, test authorisation horizontally and vertically, intercept and replay API traffic, instrument mobile apps at runtime, and validate every finding with a reproducible proof of concept before it enters a report. Each report carries CVSS 3.1 scoring, business impact in plain language, and remediation guidance specific enough for a developer to fix without a follow-up call. Fixes are retested and closed with evidence.</p>
+    <p>Recent work spans banking web and API platforms, mobile financial applications, internal networks and cloud-hosted enterprise systems. Client details stay confidential; the methodology and the thinking are what I publish.</p>
+    </section>
 
   <section id="skills" class="section">
     <h2>Technical Skills</h2>
@@ -160,7 +166,7 @@
   </section>
 </main>
 
-<footer><p>© <span id="year"></span> Syed Muhammad Afnan Ali · Penetration Tester · CRTO · CRTA</p></footer>
+<footer><p>© <span id="year"></span> Syed Muhammad Afnan Ali · Penetration Tester</p></footer>
 <script src="script.js"></script>
 </body>
 </html>
