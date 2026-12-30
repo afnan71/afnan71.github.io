@@ -73,3 +73,19 @@ h2{text-shadow:0 0 18px rgba(200,30,43,.35)}
 .hero-photo img{width:340px;height:400px;object-fit:cover;object-position:center 20%;border-radius:20px;border:2px solid var(--red);box-shadow:0 0 44px rgba(200,30,43,.5);display:block}
 .hero .terminal{max-width:100%}
 @media(max-width:900px){.hero-top{grid-template-columns:1fr}.hero-photo img{width:260px;height:310px}}
+
+/* === Silky scientific effects === */
+.aurora{position:fixed;inset:-20%;z-index:-3;pointer-events:none;background:radial-gradient(600px 400px at 20% 15%,rgba(200,30,43,.20),transparent 60%),radial-gradient(700px 500px at 85% 30%,rgba(34,197,94,.10),transparent 60%),radial-gradient(500px 500px at 50% 90%,rgba(232,197,120,.08),transparent 60%);filter:blur(40px);animation:aurora 14s ease-in-out infinite alternate}
+@keyframes aurora{from{transform:translate(-2%,-1%) scale(1)}to{transform:translate(2%,2%) scale(1.06)}}
+#particles{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55}
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(200,30,43,.13),transparent 65%);transform:translate(-50%,-50%);transition:opacity .4s}
+.card{transform-style:preserve-3d;will-change:transform}
+.hero-photo img{transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .6s}
+.hero-photo img:hover{transform:scale(1.025) rotate(-.6deg);box-shadow:0 0 70px rgba(200,30,43,.75),0 0 120px rgba(34,197,94,.18)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover::after{left:130%}
+h2::after{transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.section:hover h2::after{width:120px}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){.aurora{animation:none}#glow{display:none}}
